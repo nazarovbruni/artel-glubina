@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://artelglubina.ru/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   
@@ -16,7 +16,6 @@
     <image:image><image:loc>https://artelglubina.ru/images/service-kopiya.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/service-seriya.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/team/nazar.jpg</image:loc></image:image>
-    <image:image><image:loc>https://artelglubina.ru/images/team/motorina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/team/demina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/team/usoltseva.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/team/nazarova.jpg</image:loc></image:image>
@@ -36,7 +35,18 @@
     <image:image><image:loc>https://artelglubina.ru/images/news-sady-dushi-2.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/news-art-rossiya-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/news-basmaniya-kosmos.jpg</image:loc></image:image>
-  </url>
+      <image:image><image:loc>https://artelglubina.ru/images/news-gorod-eho-ulic-2.jpg</image:loc><image:caption>«Город. Эхо улиц» — выставка в галерее «Богородское»</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/news-h2o.jpg</image:loc><image:caption>«H2O. Жидкое состояние смыслов» — выставка Глубины</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/news-izobilie.jpg</image:loc><image:caption>«Изобилие материи» — открытый набор на выставку в зале МСХ на Кузнецком Мосту</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/news-znaki.jpg</image:loc><image:caption>«ЗНАКИ» — виртуальная выставка Секции плаката МСХ</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/og/og-glavnaya-artel-glubina.jpg</image:loc><image:caption>Глубина — женская художественная артель: картины на заказ, роспись стен, курсы</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/reviews/artem-p.jpg</image:loc><image:caption>Артём П. — отзыв о работе Артели Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/reviews/dmitry-s.jpg</image:loc><image:caption>Дмитрий С. — отзыв о работе Артели Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/reviews/elena-v.jpg</image:loc><image:caption>Елена В. — отзыв о работе Артели Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/reviews/marina-k.jpg</image:loc><image:caption>Марина К. — отзыв о работе Артели Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/rospis-sten-klassicheskiy-interer-artel-glubina.jpg</image:loc><image:caption>Роспись стен в классическом интерьере — Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/team/motorina.jpg?v=2</image:loc><image:caption>Ирина Моторина — художница женской художественной артели Глубина</image:caption></image:image>
+</url>
   <url>
     <loc>https://artelglubina.ru/works.html</loc>
     <lastmod>2026-11-10</lastmod>
@@ -63,7 +73,8 @@
     <image:image><image:loc>https://artelglubina.ru/images/works/demina-glaza-ego-stali-litsom-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/demina-ship-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/frolova-razlom-artel-glubina.jpg</image:loc></image:image>
-  </url>
+      <image:image><image:loc>https://artelglubina.ru/images/og/og-gotovye-raboty-artel-glubina.jpg</image:loc><image:caption>Готовые работы — купить картину художника | Глубина</image:caption></image:image>
+</url>
   <url>
     <loc>https://artelglubina.ru/custom-paintings.html</loc>
     <lastmod>2026-11-10</lastmod>
@@ -76,7 +87,10 @@
     <image:image><image:loc>https://artelglubina.ru/images/works/demina-pamyat-vody-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/motorina-krestnyy-hod-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/usoltseva-dialog-epoh-artel-glubina.jpg</image:loc></image:image>
-  </url>
+      <image:image><image:loc>https://artelglubina.ru/images/og/og-kartiny-na-zakaz-artel-glubina.jpg</image:loc><image:caption>Картины на заказ и копии классиков | Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/diptih-v-ekspozitsii-artel-glubina.jpg</image:loc><image:caption>Диптих художницы Артели Глубина в экспозиции выставки — живопись на заказ</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/tibet-artel-glubina.jpg</image:loc><image:caption>Картина маслом «Тибет», дворец Потала и монахи в красном — работа художницы Артели Глубина</image:caption></image:image>
+</url>
   <url>
     <loc>https://artelglubina.ru/wall-painting.html</loc>
     <lastmod>2026-11-10</lastmod>
@@ -93,7 +107,8 @@
     <image:image><image:loc>https://artelglubina.ru/images/mozaika-tsvetochnyy-ornament-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/mozaika-protsess-sborki-v-masterskoy-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/mozaika-detal-glaz-artel-glubina.jpg</image:loc></image:image>
-  </url>
+      <image:image><image:loc>https://artelglubina.ru/images/og/og-rospis-sten-artel-glubina.jpg</image:loc><image:caption>Роспись стен и мозаика на заказ в Москве — художественная артель Глубина</image:caption></image:image>
+</url>
   <url>
     <loc>https://artelglubina.ru/university-prep.html</loc>
     <lastmod>2026-11-10</lastmod>
@@ -105,7 +120,8 @@
     <image:image><image:loc>https://artelglubina.ru/images/studio-2.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/studio-3.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/studio-4.jpg</image:loc></image:image>
-  </url>
+      <image:image><image:loc>https://artelglubina.ru/images/og/og-podgotovka-v-vuz-artel-glubina.jpg</image:loc><image:caption>Подготовка в творческие вузы | Глубина</image:caption></image:image>
+</url>
   <url>
     <loc>https://artelglubina.ru/courses.html</loc>
     <lastmod>2026-11-10</lastmod>
@@ -128,7 +144,8 @@
     <image:image><image:loc>https://artelglubina.ru/images/studio-2.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/studio-3.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/studio-4.jpg</image:loc></image:image>
-  </url>
+      <image:image><image:loc>https://artelglubina.ru/images/og/og-kursy-zhivopisi-artel-glubina.jpg</image:loc><image:caption>Курсы и мастер-классы по живописи | Глубина</image:caption></image:image>
+</url>
   <url>
     <loc>https://artelglubina.ru/authors.html</loc>
     <lastmod>2026-11-10</lastmod>
@@ -144,7 +161,6 @@
     <image:image><image:loc>https://artelglubina.ru/images/works/motorina-krestnyy-hod-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/motorina-sosedi-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/motorina-tihiy-dvor-artel-glubina.jpg</image:loc></image:image>
-    <image:image><image:loc>https://artelglubina.ru/images/team/motorina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/demina-kosmos-vnutri-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/demina-pamyat-vody-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/demina-oskolki-vremeni-artel-glubina.jpg</image:loc></image:image>
@@ -165,7 +181,26 @@
     <image:image><image:loc>https://artelglubina.ru/images/works/aseeva-chernovik-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/aseeva-podstrochnik-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/team/aseeva.jpg</image:loc></image:image>
-  </url>
+      <image:image><image:loc>https://artelglubina.ru/images/homepage-courses-tile.jpg</image:loc><image:caption>Мастер-классы и курсы</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/homepage-wallpainting-tile.jpg</image:loc><image:caption>Роспись стен и мозаика</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/og/og-avtory-artel-glubina.jpg</image:loc><image:caption>Авторы — художники сообщества Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/studio-1.jpg</image:loc><image:caption>Художница пишет пейзаж у окна с видом на Москву-реку — студия Глубина на Фрунзенской набережной</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/team/belova-nadezhda-artel-glubina.jpg</image:loc><image:caption>Надежда Белова — художница женской художественной артели Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/team/frolova.jpg</image:loc><image:caption>Лиана Фролова — Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/team/motorina.jpg?v=2</image:loc><image:caption>Ирина Моторина — художница женской художественной артели Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-chudo-po-umolchaniyu-artel-glubina.jpg</image:loc><image:caption>«Чудо по умолчанию» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-gora-vidit-sny-artel-glubina.jpg</image:loc><image:caption>«Гора видит сны» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-malyy-format-artel-glubina.jpg</image:loc><image:caption>«Малый формат» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-sluchaynyy-uzor-artel-glubina.jpg</image:loc><image:caption>«Случайный узор» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-vselenskoe-delo-artel-glubina.jpg</image:loc><image:caption>«Вселенское дело» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/demina-razbudi-menya-v-rayu-artel-glubina.jpg</image:loc><image:caption>«Разбуди меня в раю» — Светлана Дёмина, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/frolova-arhetip-artel-glubina.jpg</image:loc><image:caption>«Архетип» — Лиана Фролова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/frolova-granitsa-vospriyatiya-artel-glubina.jpg</image:loc><image:caption>«Граница восприятия» — Лиана Фролова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/frolova-lichnaya-mifologiya-artel-glubina.jpg</image:loc><image:caption>«Личная мифология» — Лиана Фролова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/frolova-povsednevnyy-simvol-artel-glubina.jpg</image:loc><image:caption>«Повседневный символ» — Лиана Фролова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/nazar-predel-formy-artel-glubina.jpg</image:loc><image:caption>«Предел формы» — Юлия Назар, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/nazarova-svyazi-energii-artel-glubina.jpg</image:loc><image:caption>«Связи энергии» — Елена Назарова, Артель Глубина</image:caption></image:image>
+</url>
   <url>
     <loc>https://artelglubina.ru/try-on-wall.html</loc>
     <lastmod>2026-11-10</lastmod>
@@ -202,5 +237,36 @@
     <image:image><image:loc>https://artelglubina.ru/images/works/motorina-krestnyy-hod-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/motorina-sosedi-artel-glubina.jpg</image:loc></image:image>
     <image:image><image:loc>https://artelglubina.ru/images/works/motorina-tihiy-dvor-artel-glubina.jpg</image:loc></image:image>
-  </url>
+      <image:image><image:loc>https://artelglubina.ru/images/og/og-primerit-kartinu-artel-glubina.jpg</image:loc><image:caption>Примерить картину на стену онлайн — подбор картины для интерьера | Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/tryon-example-1-pustaya-stena.jpg</image:loc><image:caption>Пустая стена в гостиной с голубым диваном — пример для примерки картины</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/tryon-example-2.jpg</image:loc><image:caption>Пустая стена над кроватью в спальне — пример для примерки картины</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/tryon-example-3.jpg</image:loc><image:caption>Стена над серым диваном в гостиной — пример для примерки картины</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/aseeva-chernovik-artel-glubina.jpg</image:loc><image:caption>«Черновик» — Елена Асеева, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/aseeva-glava-bez-nomera-artel-glubina.jpg</image:loc><image:caption>«Глава без номера» — Елена Асеева, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/aseeva-neozvuchennoe-artel-glubina.jpg</image:loc><image:caption>«Неозвученное» — Елена Асеева, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/aseeva-podstrochnik-artel-glubina.jpg</image:loc><image:caption>«Подстрочник» — Елена Асеева, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-chudo-po-umolchaniyu-artel-glubina.jpg</image:loc><image:caption>«Чудо по умолчанию» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-malyy-format-artel-glubina.jpg</image:loc><image:caption>«Малый формат» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-sluchaynyy-uzor-artel-glubina.jpg</image:loc><image:caption>«Случайный узор» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/belova-vselenskoe-delo-artel-glubina.jpg</image:loc><image:caption>«Вселенское дело» — Надежда Белова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/demina-kosmos-vnutri-artel-glubina.jpg</image:loc><image:caption>«Космос внутри» — Светлана Дёмина, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/demina-oskolki-vremeni-artel-glubina.jpg</image:loc><image:caption>«Осколки времени» — Светлана Дёмина, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/demina-pamyat-vody-artel-glubina.jpg</image:loc><image:caption>Картина на заказ — работа Светланы Дёминой, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/demina-razbudi-menya-v-rayu-artel-glubina.jpg</image:loc><image:caption>«Разбуди меня в раю» — Светлана Дёмина, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/demina-tihiy-svidetel-artel-glubina.jpg</image:loc><image:caption>«Тихий свидетель» — Светлана Дёмина, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/frolova-arhetip-artel-glubina.jpg</image:loc><image:caption>«Архетип» — Лиана Фролова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/frolova-granitsa-vospriyatiya-artel-glubina.jpg</image:loc><image:caption>«Граница восприятия» — Лиана Фролова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/frolova-lichnaya-mifologiya-artel-glubina.jpg</image:loc><image:caption>«Личная мифология» — Лиана Фролова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/frolova-povsednevnyy-simvol-artel-glubina.jpg</image:loc><image:caption>«Повседневный символ» — Лиана Фролова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/nazar-predel-formy-artel-glubina.jpg</image:loc><image:caption>«Предел формы» — Юлия Назар, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/nazarova-nebesnaya-volchitsa-artel-glubina.jpg</image:loc><image:caption>«Небесная Волчица» — Елена Назарова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/nazarova-put-k-svetu-artel-glubina.jpg</image:loc><image:caption>«Путь к Свету» — Елена Назарова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/nazarova-svyazi-energii-artel-glubina.jpg</image:loc><image:caption>«Связи энергии» — Елена Назарова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/nazarova-tselitelnye-slezy-artel-glubina.jpg</image:loc><image:caption>«Целительные слёзы» — Елена Назарова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/nazarova-vse-svyazano-artel-glubina.jpg</image:loc><image:caption>«Всё связано» — Елена Назарова, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/usoltseva-atemporalnost-artel-glubina.jpg</image:loc><image:caption>«Атемпоральность» — Екатерина Усольцева, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/usoltseva-dialog-epoh-artel-glubina.jpg</image:loc><image:caption>Картина на заказ — работа Екатерины Усольцевой, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/usoltseva-most-artel-glubina.jpg</image:loc><image:caption>«Мост» — Екатерина Усольцева, Артель Глубина</image:caption></image:image>
+    <image:image><image:loc>https://artelglubina.ru/images/works/usoltseva-znak-i-zhest-artel-glubina.jpg</image:loc><image:caption>«Знак и жест» — Екатерина Усольцева, Артель Глубина</image:caption></image:image>
+</url>
 </urlset>
